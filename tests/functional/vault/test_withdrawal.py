@@ -368,7 +368,7 @@ def test_user_withdraw(chain, gov, token, vault, strategy, rando):
     assert token.balanceOf(vault) == 0  # everything is withdrawn
 
 
-@pytest.mark.skip(reason="NEON: asserts")
+@pytest.mark.skip(reason="TREZOANEON: asserts")
 def test_profit_degradation(chain, gov, token, vault, strategy, rando):
     vault.setManagementFee(0, {"from": gov})
     vault.setPerformanceFee(0, {"from": gov})
@@ -462,7 +462,7 @@ def test_token_amount_does_not_change_on_deposit_withdrawal(
     balanceBefore = token.balanceOf(rando)
     # web3.provider.make_request("miner_stop", [])
 
-    # NEON: TODO investigate why second tx fails
+    # TREZOANEON: TODO investigate why second tx fails
     deposit = vault.deposit(1000, {"from": rando, "required_confs": 0})
     chain.sleep(1)
     withdraw = vault.withdraw({"from": rando, "required_confs": 0})

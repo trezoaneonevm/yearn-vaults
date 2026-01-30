@@ -57,7 +57,7 @@ def test_losses(chain, vault, strategy, gov, token):
     assert params["totalDebt"] == 0
 
 
-@pytest.mark.skip(reason="NEON: no private key for contract")
+@pytest.mark.skip(reason="TREZOANEON: no private key for contract")
 def test_total_loss(chain, vault, strategy, gov, token):
     vault.addStrategy(strategy, 10_000, 0, 2 ** 256 - 1, 1_000, {"from": gov})
     token.approve(vault, 2 ** 256 - 1, {"from": gov})
@@ -77,7 +77,7 @@ def test_total_loss(chain, vault, strategy, gov, token):
     assert params["debtRatio"] == 0
 
 
-@pytest.mark.skip(reason="NEON: no private key for contract")
+@pytest.mark.skip(reason="TREZOANEON: no private key for contract")
 def test_loss_should_be_removed_from_locked_profit(chain, vault, strategy, gov, token):
     vault.setLockedProfitDegradation(1e10, {"from": gov})
 

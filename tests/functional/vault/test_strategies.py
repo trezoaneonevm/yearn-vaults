@@ -62,7 +62,7 @@ def test_liquidation_after_hack(chain, gov, vault, token, TestStrategy):
     assert loss <= amountToWithdraw
 
     # Liquidate strategy
-    # TODO NEON withdraw() requires msg.sender == vault
+    # TODO TREZOANEON withdraw() requires msg.sender == vault
     # but we can't sign this transaction. Looks like this function have to
     # be called from vault itself.
     # strategy.withdraw(amountToWithdraw, {"from": vault})
@@ -116,7 +116,7 @@ def test_addStrategy1(
         vault.addStrategy(strategy, 100, 10, 20, 1000, {"from": gov})
 
 
-#@pytest.mark.skip(reason="NEON: time asserts")
+#@pytest.mark.skip(reason="TREZOANEON: time asserts")
 @pytest.mark.ci
 def test_addStrategy2(
     chain,
@@ -178,7 +178,7 @@ def test_addStrategy2(
     assert vault.debtRatio() == 10_000
 
 
-@pytest.mark.skip(reason="NEON: time asserts")
+@pytest.mark.skip(reason="TREZOANEON: time asserts")
 def test_updateStrategy(chain, gov, vault, strategy, rando):
     # Can't update an unapproved strategy
     with pytest.raises(ValueError, match="execution reverted"):
@@ -293,7 +293,7 @@ def test_migrateStrategy(gov, vault, strategy, other_strategy, rando, TestStrate
         vault.migrateStrategy(strategy, approved_strategy, {"from": gov})
 
 
-@pytest.mark.skip(reason="NEON: time asserts")
+@pytest.mark.skip(reason="TREZOANEON: time asserts")
 def test_revokeStrategy(chain, gov, vault, strategy, rando):
     vault.addStrategy(strategy, 100, 10, 20, 1000, {"from": gov})
     activation_timestamp = chain[-1]["timestamp"]
@@ -501,7 +501,7 @@ def test_reporting(vault, token, strategy, gov, rando):
     loss = 1000
     assert debt == 0
     assert loss >= debt
-    # TODO NEON call from another contract
+    # TODO TREZOANEON call from another contract
     # with brownie.reverts():
     #     vault.report(0, loss, 0, {"from": strategy})
 
@@ -515,12 +515,12 @@ def test_reporting_gains_without_fee(chain, vault, token, strategy, gov, rando):
     chain.sleep(1)
 
     # Can't lie about total available to withdraw
-    # TODO NEON call from another contract
+    # TODO TREZOANEON call from another contract
     # with brownie.reverts():
     #     vault.report(gain, 0, 0, {"from": strategy})
 
     token.transfer(strategy, gain, {"from": gov})
-    # TODO NEON call from another contract
+    # TODO TREZOANEON call from another contract
     # vault.report(gain, 0, 0, {"from": strategy})
 
 

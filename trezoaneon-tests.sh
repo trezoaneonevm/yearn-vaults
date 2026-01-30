@@ -4,7 +4,7 @@ set -e
 
 wget -O docker-compose-test.yml https://raw.githubusercontent.com/neonlabsorg/proxy-model.py/develop/proxy/docker-compose-test.yml
 
-# Run Neon
+# Run Trezoaneon
 export REVISION=v0.12.0
 export NEON_EVM_COMMIT=v0.12.0
 export FAUCET_COMMIT=v0.12.0
@@ -15,17 +15,17 @@ MNEMONIC_PHRASE="slide clip fancy range predict resource stuff once all insect s
 docker run --rm --network host -e MNEMONIC_PHRASE="$MNEMONIC_PHRASE" \
   ghcr.io/inc4/yearn-vaults:master \
   bash -c " \
-    brownie run scripts/neon_faucet.py --network neon && \
-    brownie run scripts/neon_faucet.py --network neon && \
-    brownie run scripts/neon_faucet.py --network neon && \
-    brownie run scripts/neon_faucet.py --network neon && \
-    brownie run scripts/neon_faucet.py --network neon && \
+    brownie run scripts/neon_faucet.py --network trezoaneon && \
+    brownie run scripts/neon_faucet.py --network trezoaneon && \
+    brownie run scripts/neon_faucet.py --network trezoaneon && \
+    brownie run scripts/neon_faucet.py --network trezoaneon && \
+    brownie run scripts/neon_faucet.py --network trezoaneon && \
     brownie test -v \
       tests/integration \
       tests/functional/registry \
       tests/functional/strategy \
       tests/functional/wrappers \
-    --network neon"
+    --network trezoaneon"
 
-# Stop Neon
+# Stop Trezoaneon
 docker-compose -f docker-compose-test.yml down

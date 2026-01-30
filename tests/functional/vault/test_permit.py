@@ -28,7 +28,7 @@ def test_permit_wrong_signature(rando, vault, sign_vault_permit):
     # NOTE: Default `allowance` is unlimited, not `AMOUNT`
     signature = sign_vault_permit(vault, owner, str(rando))
     assert vault.allowance(owner.address, rando) == 0
-    # TODO NEON no revert string
+    # TODO TREZOANEON no revert string
     # with brownie.reverts("dev: invalid signature"):
     with brownie.reverts():
         # Fails because wrong `allowance` value provided
@@ -41,7 +41,7 @@ def test_permit_expired(chain, rando, vault, sign_vault_permit):
     # NOTE: Default `deadline` is 0, not a timestamp in the past
     signature = sign_vault_permit(vault, owner, str(rando), allowance=AMOUNT)
     assert vault.allowance(owner.address, rando) == 0
-    # TODO NEON no revert string
+    # TODO TREZOANEON no revert string
     # with brownie.reverts("dev: permit expired"):
     with brownie.reverts():
         # Fails because wrong `deadline` timestamp provided (it expired)
@@ -52,7 +52,7 @@ def test_permit_bad_owner(rando, vault, sign_vault_permit):
     owner = Account.create()
     signature = sign_vault_permit(vault, owner, str(rando), allowance=AMOUNT)
     assert vault.allowance(owner.address, owner.address) == 0
-    # TODO NEON no revert string
+    # TODO TREZOANEON no revert string
     # with brownie.reverts("dev: invalid owner"):
     with brownie.reverts():
         # Fails because wrong `owner` provided

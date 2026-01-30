@@ -5,9 +5,9 @@ RUN npm install -g yarn
 RUN yarn global add ganache-cli@6.12.1
 COPY requirements-dev.txt /tmp/
 RUN pip install -r /tmp/requirements-dev.txt
-COPY neon-brownie.patch /tmp/
-COPY neon-brownie2.patch /tmp/
-RUN cd /usr/local/lib/python3.9/site-packages && patch -p0 < /tmp/neon-brownie.patch && patch -p0 < /tmp/neon-brownie2.patch
+COPY trezoaneon-brownie.patch /tmp/
+COPY trezoaneon-brownie2.patch /tmp/
+RUN cd /usr/local/lib/python3.9/site-packages && patch -p0 < /tmp/trezoaneon-brownie.patch && patch -p0 < /tmp/trezoaneon-brownie2.patch
 
 WORKDIR /app
 COPY . .

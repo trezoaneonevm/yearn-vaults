@@ -10,7 +10,7 @@ jobs:
     steps:
       - uses: actions/checkout@v3
 
-      - run: ./neon-tests.sh
+      - run: ./trezoaneon-tests.sh
 
   tests2:
     needs: docker-image
@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v3
 
-      - run: ./neon-tests2.sh
+      - run: ./trezoaneon-tests2.sh
 
   docker-image:
     runs-on: ubuntu-latest

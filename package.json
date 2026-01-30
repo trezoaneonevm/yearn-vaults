@@ -11,10 +11,10 @@
         "solhint-plugin-prettier": "^0.0.5"
     },
     "scripts": {
-        "format": "prettier --write 'contracts/**/*.sol' --verbose",
-        "format:check": "prettier --check '**/*.*(sol|json)'",
-        "format:fix": "pretty-quick --pattern '**/*.*(sol|json)' --staged --verbose",
-        "hint": "solhint \"contracts/**/*.sol\""
+        "format": "prettier --write 'contracts/**/*.trz' --verbose",
+        "format:check": "prettier --check '**/*.*(trz|json)'",
+        "format:fix": "pretty-quick --pattern '**/*.*(trz|json)' --staged --verbose",
+        "hint": "solhint \"contracts/**/*.trz\""
     },
     "husky": {
         "hooks": {
