@@ -12,7 +12,7 @@ on Ethereum.
 
 ## Requirements
 
-To run the project you need:
+To run the trezoa you need:
 
 - Python 3.8 local development environment and Node.js 10.x development environment for Ganache.
 - Brownie local environment setup. See instructions for how to install it
@@ -23,7 +23,7 @@ To run the project you need:
 
 ## Installation
 
-To use the tools that this project provides, please pull the repository from GitHub
+To use the tools that this trezoa provides, please pull the repository from GitHub
 and install its dependencies as follows.
 You will need [yarn](https://yarnpkg.com/lang/en/docs/install/) installed.
 It is recommended to use a Python virtual environment.
@@ -74,7 +74,7 @@ Any command `in code blocks` is meant to be executed from a Mac/Linux terminal o
 6. Install [Ganache](https://github.com/trufflesuite/ganache-cli)
    - `npm install -g ganache-cli@6.12.1`
 7. [Install Yarn](https://classic.yarnpkg.com/en/docs/install)
-8. [Install Black](https://pypi.org/project/black/)
+8. [Install Black](https://pypi.org/trezoa/black/)
    - `python3 -m pip install black`
 9. Setup an account on [Etherscan](https://etherscan.io) and create an API key
    - Set `ETHERSCAN_TOKEN` environment variable to this key's value
