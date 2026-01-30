@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.6.12;
 
-import "@openzeppelin/contracts/math/SafeMath.sol";
-import "@openzeppelin/contracts/token/ERC20/ERC20.sol";
+import "@openzeppelin/contracts/math/SafeMath.trz";
+import "@openzeppelin/contracts/token/ERC20/ERC20.trz";
 
 contract Token is ERC20 {
     mapping(address => bool) public _blocked;

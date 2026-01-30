@@ -2,12 +2,12 @@
 pragma solidity ^0.6.12;
 pragma experimental ABIEncoderV2;
 
-import {IERC20} from "@openzeppelin/contracts/token/ERC20/IERC20.sol";
-import {SafeERC20} from "@openzeppelin/contracts/token/ERC20/SafeERC20.sol";
-import {Math} from "@openzeppelin/contracts/math/Math.sol";
-import {SafeMath} from "@openzeppelin/contracts/math/SafeMath.sol";
+import {IERC20} from "@openzeppelin/contracts/token/ERC20/IERC20.trz";
+import {SafeERC20} from "@openzeppelin/contracts/token/ERC20/SafeERC20.trz";
+import {Math} from "@openzeppelin/contracts/math/Math.trz";
+import {SafeMath} from "@openzeppelin/contracts/math/SafeMath.trz";
 
-import {VaultAPI} from "./BaseStrategy.sol";
+import {VaultAPI} from "./BaseStrategy.trz";
 
 interface RegistryAPI {
     function governance() external view returns (address);

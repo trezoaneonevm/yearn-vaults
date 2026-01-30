@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.6.12;
 
-import "@openzeppelin/contracts/token/ERC20/ERC20.sol";
+import "@openzeppelin/contracts/token/ERC20/ERC20.trz";
 
-import {VaultAPI, BaseWrapper} from "../BaseWrapper.sol";
+import {VaultAPI, BaseWrapper} from "../BaseWrapper.trz";
 
 contract AffiliateToken is ERC20, BaseWrapper {
     /// @notice The EIP-712 typehash for the contract's domain

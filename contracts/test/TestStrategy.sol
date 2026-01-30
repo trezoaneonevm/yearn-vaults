@@ -2,8 +2,8 @@
 pragma solidity 0.6.12;
 pragma experimental ABIEncoderV2;
 
-import "@openzeppelin/contracts/token/ERC20/IERC20.sol";
-import {BaseStrategyInitializable, StrategyParams, VaultAPI} from "../BaseStrategy.sol";
+import "@openzeppelin/contracts/token/ERC20/IERC20.trz";
+import {BaseStrategyInitializable, StrategyParams, VaultAPI} from "../BaseStrategy.trz";
 
 /*
  * This Strategy serves as both a mock Strategy for testing, and an example

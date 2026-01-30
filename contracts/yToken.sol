@@ -2,12 +2,12 @@
 pragma solidity ^0.6.12;
 pragma experimental ABIEncoderV2;
 
-import {Address} from "@openzeppelin/contracts/utils/Address.sol";
-import {IERC20} from "@openzeppelin/contracts/token/ERC20/IERC20.sol";
-import {SafeMath} from "@openzeppelin/contracts/math/SafeMath.sol";
-import {ReentrancyGuard} from "@openzeppelin/contracts/utils/ReentrancyGuard.sol";
+import {Address} from "@openzeppelin/contracts/utils/Address.trz";
+import {IERC20} from "@openzeppelin/contracts/token/ERC20/IERC20.trz";
+import {SafeMath} from "@openzeppelin/contracts/math/SafeMath.trz";
+import {ReentrancyGuard} from "@openzeppelin/contracts/utils/ReentrancyGuard.trz";
 
-import {VaultAPI, BaseWrapper} from "./BaseWrapper.sol";
+import {VaultAPI, BaseWrapper} from "./BaseWrapper.trz";
 
 interface IERC20Metadata {
     /**
